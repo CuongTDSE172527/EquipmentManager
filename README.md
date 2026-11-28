@@ -103,6 +103,8 @@ Windows đăng ký Task Scheduler theo tài khoản hiện tại, gọi `Equipme
 
 Flutter **3.47.9**, Dart đi kèm SDK; phiên bản thư viện khóa trong `pubspec.lock`.
 
+Luồng hoạt động theo từng tệp mã (khởi động, đăng nhập, nhập Excel, theo dõi hạn, nhắc hạn, sao lưu, OTA, hồ sơ, phát hành): [docs/LUONG-HOAT-DONG.md](docs/LUONG-HOAT-DONG.md).
+
 ```text
 lib/domain/     Model, lịch ngày/tháng, trạng thái, gia hạn, phân tích nhập liệu
 lib/data/       Drift/SQLite, quan hệ, giao dịch, migration, sao lưu
