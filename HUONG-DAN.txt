@@ -43,6 +43,8 @@ EQUIPMENTMANAGER — HƯỚNG DẪN NHANH
    - Mẫu Excel có sheet Hạng mục theo dõi: mỗi dòng một hạng mục, ghi Biển số
      (hoặc Tên phương tiện) để ghép đúng thiết bị.
    - Theo dõi hạn hiện mỗi thiết bị một dòng; bấm vào để xem các hạng mục.
+12. Từ 0.4.5 Beta: bấm nút ? trên thanh tiêu đề để xem hướng dẫn sử dụng
+   ngay trong app, có ô tìm (không cần gõ dấu).
 
 ĐỎ: quá hạn. VÀNG: sắp đến hạn. XANH: còn hạn. XÁM: cần cập nhật.
 Ngày dạng MM/yyyy có hạn đến ngày cuối tháng đó.

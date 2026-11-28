@@ -1,5 +1,11 @@
 # Thay đổi
 
+## 0.4.5 Beta
+
+Cập nhật bằng OTA từ 0.4.3/0.4.4. Không đổi cấu trúc database.
+
+- **Hướng dẫn sử dụng trong app**: nút **?** trên thanh tiêu đề mọi trang mở hướng dẫn theo từng việc (tài khoản, thêm thiết bị, nhập Excel, theo dõi hạn, gia hạn/hoàn thành, xác nhận, hồ sơ và lịch sử bảo trì, báo cáo, nhắc hạn, sao lưu, cập nhật) và bảng ý nghĩa trạng thái. Có ô tìm, không cần gõ dấu.
+
 ## 0.4.4 Beta
 
 Bản tính năng. Cập nhật bằng OTA từ 0.4.3 (Windows 0.4.1/0.4.2 vẫn cần cài tay 0.4.3 hoặc 0.4.4 một lần). Không đổi cấu trúc database; sao lưu cũ vẫn khôi phục được.

@@ -17,6 +17,7 @@ import 'controller.dart';
 import 'attachments_section.dart';
 import 'auth_screens.dart';
 import 'forms.dart';
+import 'help_page.dart';
 import 'data_page.dart';
 import 'settings_page.dart';
 import 'service_history_page.dart';
@@ -292,6 +293,14 @@ class _AppState extends State<EquipmentManagerApp> with WidgetsBindingObserver {
     page = 1;
     confirmOnly = true;
   });
+
+  Widget _helpButton(BuildContext context) => IconButton(
+    tooltip: 'Hướng dẫn sử dụng',
+    icon: const Icon(Icons.help_outline),
+    onPressed: () => Navigator.of(
+      context,
+    ).push(MaterialPageRoute<void>(builder: (_) => const HelpPage())),
+  );
 
   Widget _userMenu(BuildContext context, {required bool sidebar}) {
     final user = c.user!;
@@ -604,6 +613,7 @@ class _AppState extends State<EquipmentManagerApp> with WidgetsBindingObserver {
                             : AppBar(
                                 title: Text(titles[page]),
                                 actions: [
+                                  _helpButton(context),
                                   IconButton(
                                     tooltip: 'Làm mới',
                                     onPressed: () => _run(c.load),
@@ -755,6 +765,7 @@ class _AppState extends State<EquipmentManagerApp> with WidgetsBindingObserver {
                                             ),
                                             Text(displayDate(c.clock())),
                                             const SizedBox(width: 16),
+                                            _helpButton(context),
                                             IconButton(
                                               tooltip: 'Làm mới',
                                               onPressed: () => _run(c.load),
